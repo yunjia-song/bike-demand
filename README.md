@@ -1,6 +1,8 @@
 # Forecasting tomorrow’s bike rentals
 
-For a morning operations briefing, should a planner use yesterday’s rental count or smooth out the last seven days? **The seven-day average led in January–June 2012, then fell behind yesterday’s count.** In the next 184 daily forecasts, its average miss was 872 rentals, compared with 840 for yesterday’s count.
+This backtest compares four baselines for next-day bike rentals. Two use a single day's count, either from yesterday or from the same day last week. The other two use averages, one over the previous seven days and one over the last four matching weekdays.
+
+**The seven-day average was most accurate in validation (January–June 2012).** Over the 184 test days from July through December, yesterday's count had the lowest mean absolute error at 840 rentals per day, compared with 872 for the seven-day average.
 
 ## A daily test with only past information
 
