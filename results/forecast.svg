@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="432" viewBox="0 0 780 432" role="img" aria-labelledby="title desc">
+<title id="title">Largest test error for the seven-day average, 2012-10-29</title>
+<desc id="desc">On 2012-10-29, the seven-day average predicted 7,047 rentals. Capital Bikeshare recorded 22. The solid line shows daily rentals. The dashed line shows the next-day forecast using the mean of the previous 7 days.</desc>
+<rect width="780" height="432" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif" font-weight="400" style="font-variant-numeric:tabular-nums">
+<text x="12.00" y="25.00" font-size="19" text-anchor="start" fill="#232323">Largest test error for the seven-day average, 2012-10-29</text>
+<path d="M12 52 h30" stroke="#232323" stroke-width="2.5"/>
+<text x="50.00" y="57.00" font-size="16" text-anchor="start" fill="#232323">Recorded rentals</text>
+<path d="M228 52 h30" stroke="#865e31" stroke-width="2.5" stroke-dasharray="8 5"/>
+<text x="266.00" y="57.00" font-size="16" text-anchor="start" fill="#232323">Next-day forecast (mean of the previous 7 days)</text>
+<text x="12.00" y="95.00" font-size="16" text-anchor="start" fill="#515151">Daily bike rentals</text>
+<path d="M68 350.00 H744" stroke="#909090"/>
+<text x="60.00" y="355.00" font-size="16" text-anchor="end" fill="#515151">0</text>
+<path d="M68 290.50 H744" stroke="#dedede"/>
+<text x="60.00" y="295.50" font-size="16" text-anchor="end" fill="#515151">2,000</text>
+<path d="M68 231.00 H744" stroke="#dedede"/>
+<text x="60.00" y="236.00" font-size="16" text-anchor="end" fill="#515151">4,000</text>
+<path d="M68 171.50 H744" stroke="#dedede"/>
+<text x="60.00" y="176.50" font-size="16" text-anchor="end" fill="#515151">6,000</text>
+<path d="M68 112.00 H744" stroke="#dedede"/>
+<text x="60.00" y="117.00" font-size="16" text-anchor="end" fill="#515151">8,000</text>
+<text x="68.00" y="375.00" font-size="16" text-anchor="middle" fill="#232323">Oct 22</text>
+<text x="164.57" y="375.00" font-size="16" text-anchor="middle" fill="#232323">Oct 24</text>
+<text x="261.14" y="375.00" font-size="16" text-anchor="middle" fill="#232323">Oct 26</text>
+<text x="406.00" y="375.00" font-size="16" text-anchor="middle" fill="#232323">Oct 29</text>
+<text x="550.86" y="375.00" font-size="16" text-anchor="middle" fill="#232323">Nov 1</text>
+<text x="647.43" y="375.00" font-size="16" text-anchor="middle" fill="#232323">Nov 3</text>
+<text x="744.00" y="375.00" font-size="16" text-anchor="middle" fill="#232323">Nov 5</text>
+<polyline data-series="actual" points="68.00,140.02 116.29,127.89 164.57,121.13 212.86,131.07 261.14,128.54 309.43,116.40 357.71,217.34 406.00,349.35 454.29,317.39 502.57,184.41 550.86,171.92 599.14,176.05 647.43,197.14 695.71,198.07 744.00,193.54" fill="none" stroke="#232323" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline data-series="mean_7" points="68.00,142.95 116.29,137.93 164.57,138.21 212.86,137.23 261.14,137.87 309.43,129.28 357.71,130.29 406.00,140.34 454.29,170.25 502.57,197.32 550.86,206.36 599.14,212.19 647.43,218.98 695.71,230.52 744.00,227.76" fill="none" stroke="#865e31" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<circle cx="406.00" cy="349.35" r="4.5" fill="#232323" stroke="white" stroke-width="1.2"/>
+<text x="396.00" y="341.35" font-size="17" text-anchor="end" fill="#232323">22</text>
+<circle cx="406.00" cy="140.34" r="4.5" fill="#865e31" stroke="white" stroke-width="1.2"/>
+<text x="415.00" y="132.34" font-size="17" text-anchor="start" fill="#865e31">7,047</text>
+<text x="12.00" y="412.00" font-size="15" text-anchor="start" fill="#515151">Source: Fanaee-T (2013), UCI Bike Sharing, CC BY 4.0. Capital Bikeshare, 2012.</text>
+</g></svg>

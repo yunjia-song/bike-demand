@@ -1,0 +1,2 @@
+# Preserve the original UCI file, including its CRLF line endings.
+data/day.csv -text
